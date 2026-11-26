@@ -1233,8 +1233,18 @@ class AnatomyIslandApp {
     this.showToast(`🎁 Opened Daily Chest! Received +2 🐚 Calcium Shells & +1 🍎 ATP Berry (${this.dailyKeyState.left}/3 keys left today)`);
   }
 
+  // Fisher-Yates shuffle helper so every challenge entry gets randomized questions & options
+  shuffleArray(arr) {
+    const copy = [...arr];
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  }
+
   // Concept Monster 3-Question Battle & Central Island 5-Question Final Boss Battle
-  startQuizBattle(islandId) {
+  startQuizBattle(islandId, opts = {}) {
     // Ensure a profile exists even if player clicked "Just Browse" earlier so EXP/Stamps track accurately
     let prof = this.getActiveProfile();
     if (!prof) {
@@ -1279,13 +1289,25 @@ class AnatomyIslandApp {
       bossTitle = `⚔️ #${isl.order} ${isl.name} — ${isl.npc.monsterName}`;
     }
 
-    // Pick questions & shuffle options (判分用選項 ID，不可用按鈕位置)
-    const selected = pool.slice(0, totalCount).map((q) => {
-      const shuffledOptions = [...q.options];
-      for (let i = shuffledOptions.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [shuffledOptions[i], shuffledOptions[j]] = [shuffledOptions[j], shuffledOptions[i]];
-      }
+    // Shuffle question pool on every entry & avoid repeating the immediately preceding battle's questions
+    if (!this.recentQuizIdsByIsland) this.recentQuizIdsByIsland = {};
+    const lastIds = new Set(this.recentQuizIdsByIsland[islandId] || []);
+
+    let pickedQuestions = [];
+    if (opts && Array.isArray(opts.forceQuestionIds) && opts.forceQuestionIds.length > 0) {
+      pickedQuestions = pool.filter((q) => opts.forceQuestionIds.includes(q.id)).slice(0, totalCount);
+    } else {
+      const shuffledPool = this.shuffleArray(pool);
+      const fresh = shuffledPool.filter((q) => !lastIds.has(q.id));
+      const fallback = shuffledPool.filter((q) => lastIds.has(q.id));
+      pickedQuestions = this.shuffleArray([...fresh, ...fallback].slice(0, totalCount));
+    }
+
+    this.recentQuizIdsByIsland[islandId] = pickedQuestions.map((q) => q.id);
+
+    // Shuffle options for each selected question (判分用選項 ID，不可用按鈕位置)
+    const selected = pickedQuestions.map((q) => {
+      const shuffledOptions = this.shuffleArray(q.options);
       return { ...q, shuffledOptions };
     });
 

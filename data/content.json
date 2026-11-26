@@ -1529,6 +1529,202 @@
           "explanation": "Scalene anterior originates from the anterior tubercles of C3-C6 transverse processes and inserts on the scalene tubercle of the 1st rib, elevating the 1st rib during forced inspiration and flexing the neck.",
           "hint": "Check Scalene anterior in the Head and Neck muscle table.",
           "isIllustrative": true
+        },
+        {
+          "id": "island-01-q8",
+          "muscle": "Orbicularis oculi",
+          "image": "assets/muscles/island-01/Orbicularis_oculi_3D.jpg",
+          "question": "[Practice / 示意] Which muscle in the Head and Neck region originates at \"Orbital part: Medial part of orbital margin; Palpebral part: Medial palpebral ligament; Lacrimal part: Lacrimal bone\" and inserts at \"Skin surrounding the orbit; Lateral palpebral raphe; Upper and lower eyelids\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Orbicularis oculi (Superficial - Facial Expression)"
+            },
+            {
+              "id": "b",
+              "text": "Nasalis (Superficial - Facial Expression)"
+            },
+            {
+              "id": "c",
+              "text": "Temporalis (Deep - Mastication)"
+            },
+            {
+              "id": "d",
+              "text": "Lateral pterygoid (Deep - Mastication)"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Orbicularis oculi (Superficial - Facial Expression) — Origin: Orbital part: Medial part of orbital margin; Palpebral part: Medial palpebral ligament; Lacrimal part: Lacrimal bone. Insertion: Skin surrounding the orbit; Lateral palpebral raphe; Upper and lower eyelids. Action: Closure of eyelids. Innervation: Cranial nerve VII (facial nerve).",
+          "hint": "Review Orbicularis oculi under Superficial - Facial Expression in the Head and Neck 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-01-q9",
+          "muscle": "Orbicularis oris",
+          "image": "assets/muscles/island-01/Orbicularis_oris_3D.jpg",
+          "question": "[Practice / 示意] What are the primary action and nerve innervation of Orbicularis oris?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Action: Compression of lips; Protrusion of lips — Innervation: Cranial nerve VII (facial nerve)"
+            },
+            {
+              "id": "b",
+              "text": "Action: Unilateral: Lateral deviation of mandible (ipsilateral); Bilateral: Elevation of mandible, Retraction of mandible — Innervation: Cranial nerve V (trigeminal nerve)"
+            },
+            {
+              "id": "c",
+              "text": "Action: Unilateral: Lateral deviation of mandible (contralateral); Bilateral: Protrusion of mandible, Depression of mandible — Innervation: Cranial nerve V (trigeminal nerve)"
+            },
+            {
+              "id": "d",
+              "text": "Action: Depression of angles of mouth and mandible; Draws skin of neck superiorly when teeth are clenched — Innervation: Cranial nerve VII (facial nerve)"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Orbicularis oris (Superficial - Facial Expression) — Origin: Medial maxilla and mandible; Deep surface of peri-oral skin; Angle of mouth. Insertion: Skin and fascia of the lips. Action: Compression of lips; Protrusion of lips. Innervation: Cranial nerve VII (facial nerve).",
+          "hint": "Review Orbicularis oris under Superficial - Facial Expression in the Head and Neck 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-01-q10",
+          "muscle": "Nasalis",
+          "image": "assets/muscles/island-01/Nasalis_3D.jpg",
+          "question": "[Practice / 示意] Where does Nasalis (Superficial - Facial Expression) originate and insert?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Origin: Lateral to the nasal notch of maxilla; Insertion: Midline aponeurosis at the bridge of the nose"
+            },
+            {
+              "id": "b",
+              "text": "Origin: Superior head: Infratemporal surface of greater wing of sphenoid; Inferior head: Lateral surface of lateral pterygoid plate; Insertion: Condyle of mandible; Capsule and articular disc of TMJ"
+            },
+            {
+              "id": "c",
+              "text": "Origin: Inferior border of the mandible and parotid fascia; Insertion: Pectoral fascia overlaying pectoralis major and deltoid muscles"
+            },
+            {
+              "id": "d",
+              "text": "Origin: Anterior belly: Digastric fossa of mandible; Posterior belly: Mastoid notch of temporal bone; Insertion: Hyoid bone"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Nasalis (Superficial - Facial Expression) — Origin: Lateral to the nasal notch of maxilla. Insertion: Midline aponeurosis at the bridge of the nose. Action: Opens and closes nostrils. Innervation: Cranial nerve VII (facial nerve).",
+          "hint": "Review Nasalis under Superficial - Facial Expression in the Head and Neck 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-01-q11",
+          "muscle": "Temporalis",
+          "image": "assets/muscles/island-01/Temporalis_3D.jpg",
+          "question": "[Practice / 示意] What are the primary action and nerve innervation of Temporalis?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Action: Unilateral: Lateral deviation of mandible (ipsilateral); Bilateral: Elevation of mandible, Retraction of mandible — Innervation: Cranial nerve V (trigeminal nerve)"
+            },
+            {
+              "id": "b",
+              "text": "Action: Elevation of hyoid bone; Depression of mandible — Innervation: Anterior belly: CN V (trigeminal nerve); Posterior belly: CN VII (facial nerve)"
+            },
+            {
+              "id": "c",
+              "text": "Action: Elevation of hyoid bone; Protrusion of hyoid; Depression of mandible — Innervation: C1 spinal nerve via CN XII (hypoglossal nerve)"
+            },
+            {
+              "id": "d",
+              "text": "Action: Depression and stabilization of hyoid bone and larynx for phonation and swallowing — Innervation: Anterior rami of cervical spinal nerves (Ansa cervicalis)"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Temporalis (Deep - Mastication) — Origin: Temporal fossa; Temporal fascia. Insertion: Ramus and coronoid process of mandible. Action: Unilateral: Lateral deviation of mandible (ipsilateral); Bilateral: Elevation of mandible, Retraction of mandible. Innervation: Cranial nerve V (trigeminal nerve).",
+          "hint": "Review Temporalis under Deep - Mastication in the Head and Neck 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-01-q12",
+          "muscle": "Medial pterygoid",
+          "image": "assets/muscles/island-01/Medial_pterygoid_3D.jpg",
+          "question": "[Practice / 示意] What are the primary action and nerve innervation of Medial pterygoid?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Action: Unilateral: Lateral deviation of mandible (contralateral); Bilateral: Protrusion of mandible, Elevation of mandible — Innervation: Cranial nerve V (trigeminal nerve)"
+            },
+            {
+              "id": "b",
+              "text": "Action: Depression and stabilization of hyoid bone; Elevation of larynx during swallowing — Innervation: Anterior rami of C1 via hypoglossal nerve"
+            },
+            {
+              "id": "c",
+              "text": "Action: Unilateral: Rotation of neck (contralateral), Lateral flexion of neck (ipsilateral); Bilateral: Flexion of neck — Innervation: Anterior rami of cervical spinal nerves"
+            },
+            {
+              "id": "d",
+              "text": "Action: Lateral flexion of head (ipsilateral) — Innervation: Anterior rami of cervical spinal nerves"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Medial pterygoid (Deep - Mastication) — Origin: Deep head: Medial surface of lateral pterygoid plate of sphenoid bone and pyramidal process of palatine bone; Superficial head: Tuberosity of maxilla. Insertion: Medial surface of angle and ramus of mandible. Action: Unilateral: Lateral deviation of mandible (contralateral); Bilateral: Protrusion of mandible, Elevation of mandible. Innervation: Cranial nerve V (trigeminal nerve).",
+          "hint": "Review Medial pterygoid under Deep - Mastication in the Head and Neck 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-01-q13",
+          "muscle": "Platysma",
+          "image": "assets/muscles/island-01/Platysma_3D.jpg",
+          "question": "[Practice / 示意] Where does Platysma (Superficial Neck) originate and insert?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Origin: Inferior border of the mandible and parotid fascia; Insertion: Pectoral fascia overlaying pectoralis major and deltoid muscles"
+            },
+            {
+              "id": "b",
+              "text": "Origin: Superior part: Anterior tubercles of TP of C3-C5; Vertical part: Anterior surfaces of bodies of T1-T3 and C5-C7; Inferior part: Anterior surfaces of bodies of T1-T3; Insertion: Superior part: Tubercle of anterior arch of atlas; Vertical part: Anterior surface of bodies of C1-C3; Inferior part: Anterior tubercles of TP of C3-C6"
+            },
+            {
+              "id": "c",
+              "text": "Origin: Inferior surface of jugular process of occipital bone; Insertion: Superior surface of transverse process of atlas"
+            },
+            {
+              "id": "d",
+              "text": "Origin: Posterior tubercles of transverse processes of C2-C7; Insertion: Upper surface of 1st rib behind subclavian artery"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Platysma (Superficial Neck) — Origin: Inferior border of the mandible and parotid fascia. Insertion: Pectoral fascia overlaying pectoralis major and deltoid muscles. Action: Depression of angles of mouth and mandible; Draws skin of neck superiorly when teeth are clenched. Innervation: Cranial nerve VII (facial nerve).",
+          "hint": "Review Platysma under Superficial Neck in the Head and Neck 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-01-q14",
+          "muscle": "Digastric",
+          "image": "assets/muscles/island-01/Digastric_3D.jpg",
+          "question": "[Practice / 示意] What are the primary action and nerve innervation of Digastric?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Action: Elevation of hyoid bone; Depression of mandible — Innervation: Anterior belly: CN V (trigeminal nerve); Posterior belly: CN VII (facial nerve)"
+            },
+            {
+              "id": "b",
+              "text": "Action: Elevation of 1st rib during forced inspiration; Lateral flexion of neck (ipsilateral) — Innervation: Anterior rami of cervical spinal nerves"
+            },
+            {
+              "id": "c",
+              "text": "Action: Unilateral: Rotation of head (ipsilateral); Bilateral: Extension of head — Innervation: Suboccipital nerve"
+            },
+            {
+              "id": "d",
+              "text": "Action: Unilateral: Rotation of head (ipsilateral); Bilateral: Extension of head — Innervation: Suboccipital nerve; 1st and 2nd cervical nerves"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Digastric (Suprahyoid Neck) — Origin: Anterior belly: Digastric fossa of mandible; Posterior belly: Mastoid notch of temporal bone. Insertion: Hyoid bone. Action: Elevation of hyoid bone; Depression of mandible. Innervation: Anterior belly: CN V (trigeminal nerve); Posterior belly: CN VII (facial nerve).",
+          "hint": "Review Digastric under Suprahyoid Neck in the Head and Neck 3D Muscle Compendium.",
+          "isIllustrative": true
         }
       ]
     },
@@ -1925,6 +2121,230 @@
           "explanation": "Latissimus dorsi inserts into the floor of the intertubercular sulcus of the humerus to adduct, medially rotate, and extend the humerus, innervated by the Thoracodorsal nerve.",
           "hint": "Check Latissimus dorsi in the Shoulder muscle table.",
           "isIllustrative": true
+        },
+        {
+          "id": "island-02-q7",
+          "muscle": "Pectoralis major",
+          "image": "assets/muscles/island-02/Pectoralis_major_3D.jpg",
+          "question": "[Practice / 示意] Which muscle in the Shoulder region originates at \"Clavicular head: Anterior aspect of medial 1/2 of clavicle; Sternocostal head: Manubrium and body of sternum, Superior 6 costal cartilages, 6th rib, Aponeurosis of external oblique\" and inserts at \"Lateral lip of intertubercular sulcus of humerus\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Pectoralis major (Pectoral Region)"
+            },
+            {
+              "id": "b",
+              "text": "Serratus anterior (Pectoral Region)"
+            },
+            {
+              "id": "c",
+              "text": "Deltoid (Glenohumeral)"
+            },
+            {
+              "id": "d",
+              "text": "Infraspinatus (Rotator Cuff)"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Pectoralis major (Pectoral Region) — Origin: Clavicular head: Anterior aspect of medial 1/2 of clavicle; Sternocostal head: Manubrium and body of sternum, Superior 6 costal cartilages, 6th rib, Aponeurosis of external oblique. Insertion: Lateral lip of intertubercular sulcus of humerus. Action: Adduction, medial rotation, and flexion of humerus; Clavicular head: Flexion of extended arm; Sternocostal head: Extension of flexed arm. Innervation: Lateral and medial pectoral nerves.",
+          "hint": "Review Pectoralis major under Pectoral Region in the Shoulder 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-02-q8",
+          "muscle": "Subclavius",
+          "image": "assets/muscles/island-02/Subclavius_3D.jpg",
+          "question": "[Practice / 示意] Which muscle in the Shoulder region originates at \"Superior surface of costal end of 1st rib and adjacent 1st costal cartilage\" and inserts at \"Inferior surface of middle 1/3 of clavicle\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Subclavius (Pectoral Region)"
+            },
+            {
+              "id": "b",
+              "text": "Teres minor (Rotator Cuff)"
+            },
+            {
+              "id": "c",
+              "text": "Trapezius - Upper fibers (Superficial Back / Shoulder Girdle)"
+            },
+            {
+              "id": "d",
+              "text": "Trapezius - Lower fibers (Superficial Back / Shoulder Girdle)"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Subclavius (Pectoral Region) — Origin: Superior surface of costal end of 1st rib and adjacent 1st costal cartilage. Insertion: Inferior surface of middle 1/3 of clavicle. Action: Depression of clavicle. Innervation: Subclavian nerve.",
+          "hint": "Review Subclavius under Pectoral Region in the Shoulder 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-02-q9",
+          "muscle": "Deltoid",
+          "image": "assets/muscles/island-02/Deltoid_3D.jpg",
+          "question": "[Practice / 示意] What are the primary action and nerve innervation of Deltoid?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Action: Clavicular part: Flexion and medial rotation of humerus; Acromial part: Abduction of humerus; Scapular part: Extension and lateral rotation of humerus — Innervation: Axillary nerve"
+            },
+            {
+              "id": "b",
+              "text": "Action: Elevation, retraction, and upward rotation of scapula; Lateral flexion and extension of neck and head — Innervation: Cranial nerve XI (accessory nerve)"
+            },
+            {
+              "id": "c",
+              "text": "Action: Depression, retraction, and upward rotation of scapula — Innervation: Cranial nerve XI (accessory nerve)"
+            },
+            {
+              "id": "d",
+              "text": "Action: Retraction of scapula; Downwardly rotates scapula — Innervation: Dorsal scapular nerve"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Deltoid (Glenohumeral) — Origin: Lateral third of clavicle; Acromion; Spine of scapula. Insertion: Deltoid tuberosity of humerus. Action: Clavicular part: Flexion and medial rotation of humerus; Acromial part: Abduction of humerus; Scapular part: Extension and lateral rotation of humerus. Innervation: Axillary nerve.",
+          "hint": "Review Deltoid under Glenohumeral in the Shoulder 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-02-q10",
+          "muscle": "Infraspinatus",
+          "image": "assets/muscles/island-02/Infraspinatus_3D.jpg",
+          "question": "[Practice / 示意] Which muscle in the Shoulder region originates at \"Medial 2/3 of infraspinous fossa of scapula\" and inserts at \"Greater tubercle of humerus\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Infraspinatus (Rotator Cuff)"
+            },
+            {
+              "id": "b",
+              "text": "Rhomboid minor (Superficial Back / Shoulder Girdle)"
+            },
+            {
+              "id": "c",
+              "text": "Levator scapulae (Superficial Back / Shoulder Girdle)"
+            },
+            {
+              "id": "d",
+              "text": "Pectoralis minor (Pectoral Region)"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Infraspinatus (Rotator Cuff) — Origin: Medial 2/3 of infraspinous fossa of scapula. Insertion: Greater tubercle of humerus. Action: Lateral rotation of humerus. Innervation: Suprascapular nerve.",
+          "hint": "Review Infraspinatus under Rotator Cuff in the Shoulder 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-02-q11",
+          "muscle": "Teres minor",
+          "image": "assets/muscles/island-02/Teres_minor_3D.jpg",
+          "question": "[Practice / 示意] Where does Teres minor (Rotator Cuff) originate and insert?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Origin: Posterior aspect of superior 2/3 of lateral border of scapula; Insertion: Greater tubercle of humerus"
+            },
+            {
+              "id": "b",
+              "text": "Origin: Anterior ends of 3rd to 5th ribs; Insertion: Coracoid process of scapula"
+            },
+            {
+              "id": "c",
+              "text": "Origin: Superior surface of costal end of 1st rib and adjacent 1st costal cartilage; Insertion: Inferior surface of middle 1/3 of clavicle"
+            },
+            {
+              "id": "d",
+              "text": "Origin: Medial 2/3 of supraspinous fossa of scapula; Insertion: Greater tubercle of humerus"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Teres minor (Rotator Cuff) — Origin: Posterior aspect of superior 2/3 of lateral border of scapula. Insertion: Greater tubercle of humerus. Action: Lateral rotation of humerus. Innervation: Axillary nerve.",
+          "hint": "Review Teres minor under Rotator Cuff in the Shoulder 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-02-q12",
+          "muscle": "Trapezius - Upper fibers",
+          "image": "assets/muscles/island-02/Trapezius_3D.jpg",
+          "question": "[Practice / 示意] What are the primary action and nerve innervation of Trapezius - Upper fibers?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Action: Elevation, retraction, and upward rotation of scapula; Lateral flexion and extension of neck and head — Innervation: Cranial nerve XI (accessory nerve)"
+            },
+            {
+              "id": "b",
+              "text": "Action: Abduction of humerus — Innervation: Suprascapular nerve"
+            },
+            {
+              "id": "c",
+              "text": "Action: Adduction of humerus; Extension of humerus; Medial rotation of humerus — Innervation: Lower subscapular nerve"
+            },
+            {
+              "id": "d",
+              "text": "Action: Medial rotation of humerus — Innervation: Upper and lower subscapular nerves"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Trapezius - Upper fibers (Superficial Back / Shoulder Girdle) — Origin: External occipital protuberance and superior nuchal line; Ligamentum nuchae; Spinous process of C7. Insertion: Posterior aspect of lateral 1/3 of clavicle; Acromion of scapula. Action: Elevation, retraction, and upward rotation of scapula; Lateral flexion and extension of neck and head. Innervation: Cranial nerve XI (accessory nerve).",
+          "hint": "Review Trapezius - Upper fibers under Superficial Back / Shoulder Girdle in the Shoulder 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-02-q13",
+          "muscle": "Trapezius - Middle fibers",
+          "image": "assets/muscles/island-02/Trapezius_3D.jpg",
+          "question": "[Practice / 示意] Where does Trapezius - Middle fibers (Superficial Back / Shoulder Girdle) originate and insert?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Origin: Spinous processes of C7-T4; Insertion: Acromion of scapula; Medial 1/2 of spine of scapula"
+            },
+            {
+              "id": "b",
+              "text": "Origin: Posterior aspect of inferior angle of scapula; Insertion: Anterior surface of humerus on medial lip of intertubercular sulcus"
+            },
+            {
+              "id": "c",
+              "text": "Origin: Medial 2/3 of subscapular fossa of scapula; Insertion: Lesser tubercle of humerus"
+            },
+            {
+              "id": "d",
+              "text": "Origin: Spinous processes of T5-T12; Insertion: Medial 1/2 of spine of scapula"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Trapezius - Middle fibers (Superficial Back / Shoulder Girdle) — Origin: Spinous processes of C7-T4. Insertion: Acromion of scapula; Medial 1/2 of spine of scapula. Action: Retraction of scapula. Innervation: Cranial nerve XI (accessory nerve).",
+          "hint": "Review Trapezius - Middle fibers under Superficial Back / Shoulder Girdle in the Shoulder 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-02-q14",
+          "muscle": "Trapezius - Lower fibers",
+          "image": "assets/muscles/island-02/Trapezius_3D.jpg",
+          "question": "[Practice / 示意] Which muscle in the Shoulder region originates at \"Spinous processes of T5-T12\" and inserts at \"Medial 1/2 of spine of scapula\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Trapezius - Lower fibers (Superficial Back / Shoulder Girdle)"
+            },
+            {
+              "id": "b",
+              "text": "Subscapularis (Rotator Cuff)"
+            },
+            {
+              "id": "c",
+              "text": "Trapezius - Middle fibers (Superficial Back / Shoulder Girdle)"
+            },
+            {
+              "id": "d",
+              "text": "Rhomboid minor (Superficial Back / Shoulder Girdle)"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Trapezius - Lower fibers (Superficial Back / Shoulder Girdle) — Origin: Spinous processes of T5-T12. Insertion: Medial 1/2 of spine of scapula. Action: Depression, retraction, and upward rotation of scapula. Innervation: Cranial nerve XI (accessory nerve).",
+          "hint": "Review Trapezius - Lower fibers under Superficial Back / Shoulder Girdle in the Shoulder 3D Muscle Compendium.",
+          "isIllustrative": true
         }
       ]
     },
@@ -2234,6 +2654,90 @@
           "correctId": "a",
           "explanation": "Brachioradialis originates on the superior 2/3 of the lateral supracondylar ridge of the humerus and inserts on the lateral distal radius, acting as an elbow flexor despite its Radial nerve innervation.",
           "hint": "Check Brachioradialis in the Elbow muscle table.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-03-q7",
+          "muscle": "Coracobrachialis",
+          "image": "assets/muscles/island-03/Coracobrachialis_3D.jpg",
+          "question": "[Practice / 示意] Which muscle in the Elbow region originates at \"Coracoid process of scapula\" and inserts at \"Middle 1/3 of medial aspect of humerus\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Coracobrachialis (Anterior Arm)"
+            },
+            {
+              "id": "b",
+              "text": "Brachialis (Anterior Arm)"
+            },
+            {
+              "id": "c",
+              "text": "Anconeus (Posterior Elbow)"
+            },
+            {
+              "id": "d",
+              "text": "Pronator teres (Anterior Forearm (Pronator))"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Coracobrachialis (Anterior Arm) — Origin: Coracoid process of scapula. Insertion: Middle 1/3 of medial aspect of humerus. Action: Adduction of humerus; Flexion of humerus. Innervation: Musculocutaneous nerve.",
+          "hint": "Review Coracobrachialis under Anterior Arm in the Elbow 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-03-q8",
+          "muscle": "Anconeus",
+          "image": "assets/muscles/island-03/Anconeus_3D.jpg",
+          "question": "[Practice / 示意] What are the primary action and nerve innervation of Anconeus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Action: Extension of forearm at elbow — Innervation: Radial nerve"
+            },
+            {
+              "id": "b",
+              "text": "Action: Flexion of humerus; Flexion of forearm at elbow when supinated; Supination of forearm — Innervation: Musculocutaneous nerve"
+            },
+            {
+              "id": "c",
+              "text": "Action: Extension of forearm at elbow; Long head: Extension and adduction of humerus — Innervation: Radial nerve"
+            },
+            {
+              "id": "d",
+              "text": "Action: Pronation of forearm; Flexion of forearm at elbow — Innervation: Median nerve"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Anconeus (Posterior Elbow) — Origin: Posterior aspect of lateral epicondyle of humerus. Insertion: Olecranon; Proximal end of body of ulna. Action: Extension of forearm at elbow. Innervation: Radial nerve.",
+          "hint": "Review Anconeus under Posterior Elbow in the Elbow 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-03-q9",
+          "muscle": "Pronator teres",
+          "image": "assets/muscles/island-03/Pronator_teres_3D.jpg",
+          "question": "[Practice / 示意] Which muscle in the Elbow region originates at \"Humeral head: Medial epicondyle and adjacent supracondylar ridge via common flexor tendon; Ulnar head: Medial aspect of coronoid process of ulna\" and inserts at \"Middle 1/3 of anterolateral aspect of radius\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Pronator teres (Anterior Forearm (Pronator))"
+            },
+            {
+              "id": "b",
+              "text": "Brachioradialis (Posterior/Lateral Forearm)"
+            },
+            {
+              "id": "c",
+              "text": "Supinator (Posterior Forearm (Supinator))"
+            },
+            {
+              "id": "d",
+              "text": "Biceps brachii (Anterior Arm)"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Pronator teres (Anterior Forearm (Pronator)) — Origin: Humeral head: Medial epicondyle and adjacent supracondylar ridge via common flexor tendon; Ulnar head: Medial aspect of coronoid process of ulna. Insertion: Middle 1/3 of anterolateral aspect of radius. Action: Pronation of forearm; Flexion of forearm at elbow. Innervation: Median nerve.",
+          "hint": "Review Pronator teres under Anterior Forearm (Pronator) in the Elbow 3D Muscle Compendium.",
           "isIllustrative": true
         }
       ]
@@ -2741,6 +3245,230 @@
           "correctId": "a",
           "explanation": "Remember DAB: Dorsal interossei Abduct digits #2-4 from the axial line (3rd digit) and assist the lumbricals in MCP flexion + IP extension, innervated by the Deep branch of the ulnar nerve.",
           "hint": "Check Dorsal interossei #1-4 in the Wrist and Hands muscle table.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-04-q7",
+          "muscle": "Flexor carpi radialis",
+          "image": "assets/muscles/island-04/Flexor_carpi_radialis_3D.jpg",
+          "question": "[Practice / 示意] Which muscle in the Wrist and Hands region originates at \"Medial epicondyle of humerus via common flexor tendon\" and inserts at \"Palmar aspects of bases of 2nd and 3rd metacarpal bones\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Flexor carpi radialis (Anterior Forearm)"
+            },
+            {
+              "id": "b",
+              "text": "Palmaris longus (Anterior Forearm)"
+            },
+            {
+              "id": "c",
+              "text": "Flexor digitorum profundus (Anterior Forearm)"
+            },
+            {
+              "id": "d",
+              "text": "Extensor carpi radialis longus (Posterior Forearm)"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Flexor carpi radialis (Anterior Forearm) — Origin: Medial epicondyle of humerus via common flexor tendon. Insertion: Palmar aspects of bases of 2nd and 3rd metacarpal bones. Action: Flexion of hand at wrist; Abduction of hand at wrist. Innervation: Median nerve.",
+          "hint": "Review Flexor carpi radialis under Anterior Forearm in the Wrist and Hands 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-04-q8",
+          "muscle": "Flexor carpi ulnaris",
+          "image": "assets/muscles/island-04/Flexor_carpi_ulnaris_3D.jpg",
+          "question": "[Practice / 示意] What are the primary action and nerve innervation of Flexor carpi ulnaris?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Action: Flexion of hand at wrist; Adduction of hand at wrist — Innervation: Ulnar nerve"
+            },
+            {
+              "id": "b",
+              "text": "Action: Flexion of hand at wrist; Flexion of digits #2-5 at MP and DIP joints — Innervation: Medial 1/2: Ulnar nerve; Lateral 1/2: Anterior interosseous nerve (median nerve)"
+            },
+            {
+              "id": "c",
+              "text": "Action: Extension of hand at wrist; Abduction of hand at wrist — Innervation: Radial nerve"
+            },
+            {
+              "id": "d",
+              "text": "Action: Extension of hand at wrist; Adduction of hand at wrist — Innervation: Posterior interosseous nerve (branch of radial nerve)"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Flexor carpi ulnaris (Anterior Forearm) — Origin: Humeral head: Medial epicondyle of humerus via common flexor tendon; Ulnar head: Proximal 2/3 body of ulna, Olecranon of ulna. Insertion: Pisiform bone; Hook of hamate bone; Palmar aspect of base of 5th metacarpal bone. Action: Flexion of hand at wrist; Adduction of hand at wrist. Innervation: Ulnar nerve.",
+          "hint": "Review Flexor carpi ulnaris under Anterior Forearm in the Wrist and Hands 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-04-q9",
+          "muscle": "Palmaris longus",
+          "image": "assets/muscles/island-04/Palmaris_longus_3D.jpg",
+          "question": "[Practice / 示意] Where does Palmaris longus (Anterior Forearm) originate and insert?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Origin: Medial epicondyle of humerus via common flexor tendon; Insertion: Palmar aponeurosis of hand; Flexor retinaculum of hand"
+            },
+            {
+              "id": "b",
+              "text": "Origin: Inferior 1/3 of lateral supracondylar ridge of humerus; Insertion: Dorsal aspect of base of 2nd metacarpal bone"
+            },
+            {
+              "id": "c",
+              "text": "Origin: Lateral epicondyle of humerus via common extensor tendon; Insertion: Medial aspect of base of 5th metacarpal bone"
+            },
+            {
+              "id": "d",
+              "text": "Origin: Lateral epicondyle of humerus via common extensor tendon; Insertion: Extensor expansion of 5th digit"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Palmaris longus (Anterior Forearm) — Origin: Medial epicondyle of humerus via common flexor tendon. Insertion: Palmar aponeurosis of hand; Flexor retinaculum of hand. Action: Flexion of hand at wrist; Stabilization of palmar aponeurosis. Innervation: Median nerve.",
+          "hint": "Review Palmaris longus under Anterior Forearm in the Wrist and Hands 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-04-q10",
+          "muscle": "Flexor pollicis longus",
+          "image": "assets/muscles/island-04/Flexor_pollicis_longus_3D.jpg",
+          "question": "[Practice / 示意] Where does Flexor pollicis longus (Anterior Forearm) originate and insert?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Origin: Anterior surface of radius; Adjacent interosseous membrane of forearm; Insertion: Palmar aspect of base of distal phalanx of thumb"
+            },
+            {
+              "id": "b",
+              "text": "Origin: Posterior aspect of middle 1/2 of ulna; Adjacent interosseous membrane; Insertion: Dorsal aspect of base of distal phalanx of thumb"
+            },
+            {
+              "id": "c",
+              "text": "Origin: Posterior surface of distal 1/3 of ulna; Adjacent interosseous membrane; Insertion: Extensor expansion of 2nd digit"
+            },
+            {
+              "id": "d",
+              "text": "Origin: Tubercle of trapezium; Palmar aspect of capitate and trapezoid; Flexor retinaculum; Insertion: Lateral aspect of base of proximal phalanx of thumb"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Flexor pollicis longus (Anterior Forearm) — Origin: Anterior surface of radius; Adjacent interosseous membrane of forearm. Insertion: Palmar aspect of base of distal phalanx of thumb. Action: Flexion of thumb at MCP and IP joints. Innervation: Anterior interosseous nerve (branch of median nerve).",
+          "hint": "Review Flexor pollicis longus under Anterior Forearm in the Wrist and Hands 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-04-q11",
+          "muscle": "Extensor carpi radialis longus",
+          "image": "assets/muscles/island-04/Extensor_carpi_radialis_longus_3D.jpg",
+          "question": "[Practice / 示意] Which muscle in the Wrist and Hands region originates at \"Inferior 1/3 of lateral supracondylar ridge of humerus\" and inserts at \"Dorsal aspect of base of 2nd metacarpal bone\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Extensor carpi radialis longus (Posterior Forearm)"
+            },
+            {
+              "id": "b",
+              "text": "Extensor indicis (Posterior Forearm)"
+            },
+            {
+              "id": "c",
+              "text": "Flexor pollicis brevis (Intrinsic Hand - Thenar)"
+            },
+            {
+              "id": "d",
+              "text": "Abductor digiti minimi (Intrinsic Hand - Hypothenar)"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Extensor carpi radialis longus (Posterior Forearm) — Origin: Inferior 1/3 of lateral supracondylar ridge of humerus. Insertion: Dorsal aspect of base of 2nd metacarpal bone. Action: Extension of hand at wrist; Abduction of hand at wrist. Innervation: Radial nerve.",
+          "hint": "Review Extensor carpi radialis longus under Posterior Forearm in the Wrist and Hands 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-04-q12",
+          "muscle": "Extensor carpi radialis brevis",
+          "image": "assets/muscles/island-04/Extensor_carpi_radialis_brevis_3D.jpg",
+          "question": "[Practice / 示意] What are the primary action and nerve innervation of Extensor carpi radialis brevis?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Action: Extension of hand at wrist; Abduction of hand at wrist — Innervation: Deep branch of radial nerve"
+            },
+            {
+              "id": "b",
+              "text": "Action: Flexion of thumb at MCP joint — Innervation: Recurrent branch of median nerve"
+            },
+            {
+              "id": "c",
+              "text": "Action: Abduction of 5th digit at MCP joint — Innervation: Deep branch of ulnar nerve"
+            },
+            {
+              "id": "d",
+              "text": "Action: Opposition of 5th digit towards thumb — Innervation: Deep branch of ulnar nerve"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Extensor carpi radialis brevis (Posterior Forearm) — Origin: Lateral epicondyle of humerus via common extensor tendon. Insertion: Dorsal aspect of base of 3rd metacarpal bone. Action: Extension of hand at wrist; Abduction of hand at wrist. Innervation: Deep branch of radial nerve.",
+          "hint": "Review Extensor carpi radialis brevis under Posterior Forearm in the Wrist and Hands 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-04-q13",
+          "muscle": "Extensor carpi ulnaris",
+          "image": "assets/muscles/island-04/Extensor_carpi_ulnaris_3D.jpg",
+          "question": "[Practice / 示意] Where does Extensor carpi ulnaris (Posterior Forearm) originate and insert?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Origin: Lateral epicondyle of humerus via common extensor tendon; Insertion: Medial aspect of base of 5th metacarpal bone"
+            },
+            {
+              "id": "b",
+              "text": "Origin: Pisiform bone; Tendon of flexor carpi ulnaris; Insertion: Medial aspect of base of proximal phalanx of 5th digit"
+            },
+            {
+              "id": "c",
+              "text": "Origin: Hook of hamate bone; Flexor retinaculum; Insertion: Medial aspect of 5th metacarpal bone"
+            },
+            {
+              "id": "d",
+              "text": "Origin: 3rd: Tendon of FDP to digit #4; 4th: Tendon of FDP to digit #5; Insertion: Lateral aspect of extensor expansion of digits #4 and #5"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Extensor carpi ulnaris (Posterior Forearm) — Origin: Lateral epicondyle of humerus via common extensor tendon. Insertion: Medial aspect of base of 5th metacarpal bone. Action: Extension of hand at wrist; Adduction of hand at wrist. Innervation: Posterior interosseous nerve (branch of radial nerve).",
+          "hint": "Review Extensor carpi ulnaris under Posterior Forearm in the Wrist and Hands 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-04-q14",
+          "muscle": "Extensor digitorum",
+          "image": "assets/muscles/island-04/Extensor_digitorum_3D.jpg",
+          "question": "[Practice / 示意] Which muscle in the Wrist and Hands region originates at \"Lateral epicondyle of humerus via common extensor tendon\" and inserts at \"Dorsal aspect of base of middle and distal phalanges of digits #2-5\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Extensor digitorum (Posterior Forearm)"
+            },
+            {
+              "id": "b",
+              "text": "Opponens digiti minimi (Intrinsic Hand - Hypothenar)"
+            },
+            {
+              "id": "c",
+              "text": "Lumbricals #3+4 (Intrinsic Hand - Short Palmar)"
+            },
+            {
+              "id": "d",
+              "text": "Palmaris brevis (Intrinsic Hand - Short Palmar)"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Extensor digitorum (Posterior Forearm) — Origin: Lateral epicondyle of humerus via common extensor tendon. Insertion: Dorsal aspect of base of middle and distal phalanges of digits #2-5. Action: Extension of hand at wrist; Extension of digits #2-5 at MP and IP joints. Innervation: Posterior interosseous nerve (branch of radial nerve).",
+          "hint": "Review Extensor digitorum under Posterior Forearm in the Wrist and Hands 3D Muscle Compendium.",
           "isIllustrative": true
         }
       ]
@@ -3259,6 +3987,230 @@
           "explanation": "Puborectalis (part of Levator ani) originates from the posterior surface of the pubic bones and forms a sling posterior to the rectum, drawing it upwards and forwards to maintain fecal continence.",
           "hint": "Check Puborectalis in the Trunk muscle table.",
           "isIllustrative": true
+        },
+        {
+          "id": "island-05-q7",
+          "muscle": "Serratus posterior superior",
+          "image": "assets/muscles/island-05/Serratus_posterior_superior_3D.jpg",
+          "question": "[Practice / 示意] Which muscle in the Trunk region originates at \"Ligamentum nuchae; Spinous processes of C7-T3; Supraspinous ligaments\" and inserts at \"External surfaces of 2nd to 5th ribs\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Serratus posterior superior (Intermediate Extrinsic Back)"
+            },
+            {
+              "id": "b",
+              "text": "Splenius (capitis & cervicis) (Superficial Intrinsic Back)"
+            },
+            {
+              "id": "c",
+              "text": "Semispinalis (thoracis, cervicis, capitis) (Deep Intrinsic Back)"
+            },
+            {
+              "id": "d",
+              "text": "Interspinales (Minor Deep Intrinsic Back)"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Serratus posterior superior (Intermediate Extrinsic Back) — Origin: Ligamentum nuchae; Spinous processes of C7-T3; Supraspinous ligaments. Insertion: External surfaces of 2nd to 5th ribs. Action: Elevation of ribs #2-5 at costovertebral joints (aids in respiration). Innervation: Anterior rami of thoracic spinal nerves.",
+          "hint": "Review Serratus posterior superior under Intermediate Extrinsic Back in the Trunk 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-05-q8",
+          "muscle": "Serratus posterior inferior",
+          "image": "assets/muscles/island-05/Serratus_posterior_inferior_3D.jpg",
+          "question": "[Practice / 示意] What are the primary action and nerve innervation of Serratus posterior inferior?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Action: Depression of ribs #9-12 at costovertebral joints (aids in respiration) — Innervation: Anterior rami of thoracic spinal nerves"
+            },
+            {
+              "id": "b",
+              "text": "Action: Unilateral: Lateral flexion of trunk (ipsilateral), Rotation of trunk (contralateral); Bilateral: Extension of trunk — Innervation: Posterior rami of spinal nerves"
+            },
+            {
+              "id": "c",
+              "text": "Action: Stabilization of vertebral column — Innervation: Posterior rami of spinal nerves"
+            },
+            {
+              "id": "d",
+              "text": "Action: Unilateral: Rotation of trunk (contralateral); Bilateral: Stabilization of vertebral column, Extension of trunk, Proprioception — Innervation: Posterior rami of spinal nerves"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Serratus posterior inferior (Intermediate Extrinsic Back) — Origin: Spinous processes of T11-L2; Supraspinous ligaments. Insertion: External surfaces of 9th to 12th ribs. Action: Depression of ribs #9-12 at costovertebral joints (aids in respiration). Innervation: Anterior rami of thoracic spinal nerves.",
+          "hint": "Review Serratus posterior inferior under Intermediate Extrinsic Back in the Trunk 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-05-q9",
+          "muscle": "Splenius (capitis & cervicis)",
+          "image": "assets/muscles/island-05/Splenius_3D.jpg",
+          "question": "[Practice / 示意] Where does Splenius (capitis & cervicis) (Superficial Intrinsic Back) originate and insert?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Origin: Ligamentum nuchae; Spinous processes of C7-T3 or T4 vertebrae; Insertion: Splenius capitis: Mastoid process of temporal bone and lateral 1/3 of superior nuchal line; Splenius cervicis: Tubercles of transverse processes of C1-C3 or C4"
+            },
+            {
+              "id": "b",
+              "text": "Origin: Superior aspect of spinous processes along vertebral column; Insertion: Inferior aspect of adjacent spinous processes along vertebral column"
+            },
+            {
+              "id": "c",
+              "text": "Origin: Transverse processes of vertebrae; Insertion: Brevis: Laminae and spinous processes 1 segment above; Longus: Laminae and spinous processes 2 segments above"
+            },
+            {
+              "id": "d",
+              "text": "Origin: Outer surface of 5th to 12th ribs; Insertion: Linea alba; Pubic crest and tubercle; ASIS; Iliac crest"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Splenius (capitis & cervicis) (Superficial Intrinsic Back) — Origin: Ligamentum nuchae; Spinous processes of C7-T3 or T4 vertebrae. Insertion: Splenius capitis: Mastoid process of temporal bone and lateral 1/3 of superior nuchal line; Splenius cervicis: Tubercles of transverse processes of C1-C3 or C4. Action: Unilateral: Lateral flexion and rotation of neck (ipsilateral); Bilateral: Extension of head and neck. Innervation: Posterior rami of cervical nerves.",
+          "hint": "Review Splenius (capitis & cervicis) under Superficial Intrinsic Back in the Trunk 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-05-q10",
+          "muscle": "Erector spinae (Iliocostalis, Longissimus, Spinalis)",
+          "image": "assets/muscles/island-05/Erector_spinae_3D.jpg",
+          "question": "[Practice / 示意] Which muscle in the Trunk region originates at \"Broad tendon from posterior part of iliac crest, posterior surface of sacrum, sacroiliac ligaments, sacral and inferior lumbar spinous processes, supraspinous ligament\" and inserts at \"Iliocostalis: Angles of lower ribs and cervical TP; Longissimus: Ribs between tubercles and angles, thoracic/cervical TP, mastoid process; Spinalis: Spinous processes in upper thoracic region and cranium\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Erector spinae (Iliocostalis, Longissimus, Spinalis) (Intermediate Intrinsic Back)"
+            },
+            {
+              "id": "b",
+              "text": "Rotatores (brevis & longus) (Minor Deep Intrinsic Back)"
+            },
+            {
+              "id": "c",
+              "text": "External obliques (Abdominal Wall)"
+            },
+            {
+              "id": "d",
+              "text": "Rectus abdominis (Abdominal Wall)"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Erector spinae (Iliocostalis, Longissimus, Spinalis) (Intermediate Intrinsic Back) — Origin: Broad tendon from posterior part of iliac crest, posterior surface of sacrum, sacroiliac ligaments, sacral and inferior lumbar spinous processes, supraspinous ligament. Insertion: Iliocostalis: Angles of lower ribs and cervical TP; Longissimus: Ribs between tubercles and angles, thoracic/cervical TP, mastoid process; Spinalis: Spinous processes in upper thoracic region and cranium. Action: Unilateral: Lateral flexion of vertebral column (ipsilateral); Bilateral: Extend vertebral column and head. Innervation: Posterior rami of spinal nerves.",
+          "hint": "Review Erector spinae (Iliocostalis, Longissimus, Spinalis) under Intermediate Intrinsic Back in the Trunk 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-05-q11",
+          "muscle": "Semispinalis (thoracis, cervicis, capitis)",
+          "image": "assets/muscles/island-05/Semispinalis_3D.jpg",
+          "question": "[Practice / 示意] What are the primary action and nerve innervation of Semispinalis (thoracis, cervicis, capitis)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Action: Unilateral: Lateral flexion of trunk (ipsilateral), Rotation of trunk (contralateral); Bilateral: Extension of trunk — Innervation: Posterior rami of spinal nerves"
+            },
+            {
+              "id": "b",
+              "text": "Action: Unilateral: Rotation of trunk (contralateral), Lateral flexion (ipsilateral); Bilateral: Compression of abdominal contents, Flexion of trunk — Innervation: Lower intercostal nerves; Subcostal nerve"
+            },
+            {
+              "id": "c",
+              "text": "Action: Compression of abdominal contents; Flexion of trunk; Stabilization of pelvis — Innervation: Lower intercostal nerves; Subcostal nerve"
+            },
+            {
+              "id": "d",
+              "text": "Action: Unilateral: Lateral flexion of trunk (ipsilateral), Elevation of ilium (ipsilateral); Bilateral: Extension of lumbar vertebral column, Fixation of 12th rib during respiration, Stabilization of lumbar spine and pelvis — Innervation: Subcostal nerve; L1-L4 spinal nerves"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Semispinalis (thoracis, cervicis, capitis) (Deep Intrinsic Back) — Origin: Transverse processes of C4-T10 vertebrae. Insertion: Occipital bone and spinous processes in upper thoracic and cervical regions (spanning 4-6 segments). Action: Unilateral: Lateral flexion of trunk (ipsilateral), Rotation of trunk (contralateral); Bilateral: Extension of trunk. Innervation: Posterior rami of spinal nerves.",
+          "hint": "Review Semispinalis (thoracis, cervicis, capitis) under Deep Intrinsic Back in the Trunk 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-05-q12",
+          "muscle": "Interspinales",
+          "image": "assets/muscles/island-05/Rotatores_3D.jpg",
+          "question": "[Practice / 示意] Which muscle in the Trunk region originates at \"Superior aspect of spinous processes along vertebral column\" and inserts at \"Inferior aspect of adjacent spinous processes along vertebral column\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Interspinales (Minor Deep Intrinsic Back)"
+            },
+            {
+              "id": "b",
+              "text": "Quadratus lumborum (Posterior Abdominal Wall)"
+            },
+            {
+              "id": "c",
+              "text": "Diaphragm (Thoracic / Respiratory)"
+            },
+            {
+              "id": "d",
+              "text": "Pubococcygeus (Pelvic Floor (Levator Ani))"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Interspinales (Minor Deep Intrinsic Back) — Origin: Superior aspect of spinous processes along vertebral column. Insertion: Inferior aspect of adjacent spinous processes along vertebral column. Action: Stabilization of vertebral column. Innervation: Posterior rami of spinal nerves.",
+          "hint": "Review Interspinales under Minor Deep Intrinsic Back in the Trunk 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-05-q13",
+          "muscle": "Intertransversarii",
+          "image": "assets/muscles/island-05/Rotatores_3D.jpg",
+          "question": "[Practice / 示意] What are the primary action and nerve innervation of Intertransversarii?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Action: Stabilization of vertebral column — Innervation: Anterior and posterior rami of spinal nerves"
+            },
+            {
+              "id": "b",
+              "text": "Action: Primary muscle of inspiration; Draws central tendon inferiorly to change volume and pressure within thoracic and abdominal cavities — Innervation: Phrenic nerve"
+            },
+            {
+              "id": "c",
+              "text": "Action: Elevation of pelvic floor — Innervation: Nerve to levator ani muscles; Inferior rectal nerves"
+            },
+            {
+              "id": "d",
+              "text": "Action: Support for pelvic viscera; Elevation of pelvic floor — Innervation: Nerve to levator ani muscles"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Intertransversarii (Minor Deep Intrinsic Back) — Origin: Transverse processes of cervical, thoracic, and lumbar vertebrae. Insertion: Transverse processes of vertebra superior to origin. Action: Stabilization of vertebral column. Innervation: Anterior and posterior rami of spinal nerves.",
+          "hint": "Review Intertransversarii under Minor Deep Intrinsic Back in the Trunk 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-05-q14",
+          "muscle": "Rotatores (brevis & longus)",
+          "image": "assets/muscles/island-05/Rotatores_3D.jpg",
+          "question": "[Practice / 示意] Where does Rotatores (brevis & longus) (Minor Deep Intrinsic Back) originate and insert?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Origin: Transverse processes of vertebrae; Insertion: Brevis: Laminae and spinous processes 1 segment above; Longus: Laminae and spinous processes 2 segments above"
+            },
+            {
+              "id": "b",
+              "text": "Origin: Posterior surface of bodies of pubic bones (lateral to puborectalis); Insertion: Coccyx; Anococcygeal ligament; Perineal body and musculature of prostate/vagina"
+            },
+            {
+              "id": "c",
+              "text": "Origin: Ischial spine; Sacrospinous ligament; Insertion: Inferior end of sacrum; Coccyx"
+            },
+            {
+              "id": "d",
+              "text": "Origin: Medial surface of ischial ramus; Insertion: Contralateral muscle and perineal body"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Rotatores (brevis & longus) (Minor Deep Intrinsic Back) — Origin: Transverse processes of vertebrae. Insertion: Brevis: Laminae and spinous processes 1 segment above; Longus: Laminae and spinous processes 2 segments above. Action: Unilateral: Rotation of trunk (contralateral); Bilateral: Stabilization of vertebral column, Extension of trunk, Proprioception. Innervation: Posterior rami of spinal nerves.",
+          "hint": "Review Rotatores (brevis & longus) under Minor Deep Intrinsic Back in the Trunk 3D Muscle Compendium.",
+          "isIllustrative": true
         }
       ]
     },
@@ -3628,6 +4580,258 @@
           "explanation": "Gluteus maximus inserts into the iliotibial tract (upper fibers) and gluteal tuberosity of the femur (lower fibers) to extend and laterally rotate the hip, innervated by the Inferior gluteal nerve.",
           "hint": "Check Gluteus maximus in the Hip muscle table.",
           "isIllustrative": true
+        },
+        {
+          "id": "island-06-q6",
+          "muscle": "Psoas major",
+          "image": "assets/muscles/island-06/Psoas_major_3D.jpg",
+          "question": "[Practice / 示意] What are the primary action and nerve innervation of Psoas major?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Action: Unilateral: Flexion and external rotation of femur at hip, Lateral flexion of trunk (ipsilateral); Bilateral: Flexion of trunk — Innervation: Anterior rami of lumbar spinal nerves"
+            },
+            {
+              "id": "b",
+              "text": "Action: Abduction and medial rotation of femur at hip joint — Innervation: Superior gluteal nerve"
+            },
+            {
+              "id": "c",
+              "text": "Action: Lateral rotation of hip when extended; Abduction of hip when flexed — Innervation: Posterior rami of S1 and S2 spinal nerves"
+            },
+            {
+              "id": "d",
+              "text": "Action: Lateral rotation of hip when extended; Abduction of hip when flexed — Innervation: Nerve to obturator internus"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Psoas major (Anterior Hip / Iliopsoas) — Origin: Anterolateral surfaces of T12-L5 vertebrae and intervertebral discs. Insertion: Lesser trochanter of femur (inserts as iliopsoas tendon). Action: Unilateral: Flexion and external rotation of femur at hip, Lateral flexion of trunk (ipsilateral); Bilateral: Flexion of trunk. Innervation: Anterior rami of lumbar spinal nerves.",
+          "hint": "Review Psoas major under Anterior Hip / Iliopsoas in the Hip 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-06-q7",
+          "muscle": "Gluteus minimus",
+          "image": "assets/muscles/island-06/Gluteus_minimus_3D.jpg",
+          "question": "[Practice / 示意] What are the primary action and nerve innervation of Gluteus minimus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Action: Abduction and medial rotation of femur at hip joint — Innervation: Superior gluteal nerve"
+            },
+            {
+              "id": "b",
+              "text": "Action: Lateral rotation of hip when extended; Abduction of hip when flexed — Innervation: Nerve to quadratus femoris"
+            },
+            {
+              "id": "c",
+              "text": "Action: Adduction, flexion, and lateral rotation of femur at hip joint — Innervation: Obturator nerve"
+            },
+            {
+              "id": "d",
+              "text": "Action: Adduction of femur at hip; Adductor part: Flexion of femur at hip; Hamstring part: Extension and lateral rotation of femur at hip — Innervation: Adductor part: Obturator nerve; Hamstring part: Tibial division of sciatic nerve"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Gluteus minimus (Gluteal Region) — Origin: External surface of ilium between anterior and inferior gluteal lines. Insertion: Anterolateral ridge on greater trochanter of femur. Action: Abduction and medial rotation of femur at hip joint. Innervation: Superior gluteal nerve.",
+          "hint": "Review Gluteus minimus under Gluteal Region in the Hip 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-06-q8",
+          "muscle": "Tensor fasciae latae",
+          "image": "assets/muscles/island-06/Tensor_fasciae_latae_3D.jpg",
+          "question": "[Practice / 示意] Where does Tensor fasciae latae (Gluteal Region) originate and insert?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Origin: Lateral aspect of iliac crest between iliac tubercle and ASIS; Insertion: Iliotibial tract"
+            },
+            {
+              "id": "b",
+              "text": "Origin: External surface of body of pubis; Insertion: Linea aspera on middle 1/3 of shaft of femur"
+            },
+            {
+              "id": "c",
+              "text": "Origin: Adductor part: Ischiopubic ramus; Hamstring part: Ischial tuberosity; Insertion: Adductor part: Posterior surface of proximal femur, Linea aspera, Medial supracondylar line; Hamstring part: Adductor tubercle, Medial supracondylar line"
+            },
+            {
+              "id": "d",
+              "text": "Origin: Outer surface of obturator membrane; Superior and inferior pubic rami; Insertion: Trochanteric fossa of femur"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Tensor fasciae latae (Gluteal Region) — Origin: Lateral aspect of iliac crest between iliac tubercle and ASIS. Insertion: Iliotibial tract. Action: Abduction, medial rotation, and flexion of femur at hip joint; Extension of leg at knee joint. Innervation: Superior gluteal nerve.",
+          "hint": "Review Tensor fasciae latae under Gluteal Region in the Hip 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-06-q9",
+          "muscle": "Obturator internus",
+          "image": "assets/muscles/island-06/Obturator_internus_3D.jpg",
+          "question": "[Practice / 示意] What are the primary action and nerve innervation of Obturator internus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Action: Lateral rotation of hip when extended; Abduction of hip when flexed — Innervation: Nerve to obturator internus"
+            },
+            {
+              "id": "b",
+              "text": "Action: Adduction and lateral rotation of femur at hip; Holds head of femur in acetabulum — Innervation: Obturator nerve"
+            },
+            {
+              "id": "c",
+              "text": "Action: Unilateral: Flexion and external rotation of femur at hip, Lateral flexion of trunk (ipsilateral); Bilateral: Flexion of trunk — Innervation: Anterior rami of lumbar spinal nerves"
+            },
+            {
+              "id": "d",
+              "text": "Action: Abduction and medial rotation of femur at hip joint; Keeps pelvis level when opposite leg is raised — Innervation: Superior gluteal nerve"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Obturator internus (Deep External Rotators) — Origin: Inner surface of obturator membrane; Margin of obturator foramen. Insertion: Medial surface of greater trochanter of femur above trochanteric fossa. Action: Lateral rotation of hip when extended; Abduction of hip when flexed. Innervation: Nerve to obturator internus.",
+          "hint": "Review Obturator internus under Deep External Rotators in the Hip 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-06-q10",
+          "muscle": "Superior gemellus",
+          "image": "assets/muscles/island-06/Superior_gemellus_3D.jpg",
+          "question": "[Practice / 示意] Where does Superior gemellus (Deep External Rotators) originate and insert?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Origin: External surface of ischial spine; Insertion: Medial surface of greater trochanter with obturator internus tendon"
+            },
+            {
+              "id": "b",
+              "text": "Origin: Anterolateral surfaces of T12-L5 vertebrae and intervertebral discs; Insertion: Lesser trochanter of femur (inserts as iliopsoas tendon)"
+            },
+            {
+              "id": "c",
+              "text": "Origin: External surface of ilium between anterior and posterior gluteal lines; Insertion: Lateral surface of greater trochanter of femur"
+            },
+            {
+              "id": "d",
+              "text": "Origin: Lateral aspect of iliac crest between iliac tubercle and ASIS; Insertion: Iliotibial tract"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Superior gemellus (Deep External Rotators) — Origin: External surface of ischial spine. Insertion: Medial surface of greater trochanter with obturator internus tendon. Action: Lateral rotation of hip when extended; Abduction of hip when flexed. Innervation: Nerve to obturator internus.",
+          "hint": "Review Superior gemellus under Deep External Rotators in the Hip 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-06-q11",
+          "muscle": "Inferior gemellus",
+          "image": "assets/muscles/island-06/Inferior_gemellus_3D.jpg",
+          "question": "[Practice / 示意] Which muscle in the Hip region originates at \"Upper aspect of ischial tuberosity\" and inserts at \"Medial surface of greater trochanter with obturator internus tendon\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Inferior gemellus (Deep External Rotators)"
+            },
+            {
+              "id": "b",
+              "text": "Gluteus medius (Gluteal Region)"
+            },
+            {
+              "id": "c",
+              "text": "Tensor fasciae latae (Gluteal Region)"
+            },
+            {
+              "id": "d",
+              "text": "Obturator internus (Deep External Rotators)"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Inferior gemellus (Deep External Rotators) — Origin: Upper aspect of ischial tuberosity. Insertion: Medial surface of greater trochanter with obturator internus tendon. Action: Lateral rotation of hip when extended; Abduction of hip when flexed. Innervation: Nerve to quadratus femoris.",
+          "hint": "Review Inferior gemellus under Deep External Rotators in the Hip 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-06-q12",
+          "muscle": "Quadratus femoris",
+          "image": "assets/muscles/island-06/Quadratus_femoris_3D.jpg",
+          "question": "[Practice / 示意] What are the primary action and nerve innervation of Quadratus femoris?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Action: Lateral rotation of hip when extended; Abduction of hip when flexed — Innervation: Nerve to quadratus femoris"
+            },
+            {
+              "id": "b",
+              "text": "Action: Abduction, medial rotation, and flexion of femur at hip joint; Extension of leg at knee joint — Innervation: Superior gluteal nerve"
+            },
+            {
+              "id": "c",
+              "text": "Action: Lateral rotation of hip when extended; Abduction of hip when flexed — Innervation: Nerve to obturator internus"
+            },
+            {
+              "id": "d",
+              "text": "Action: Lateral rotation of hip when extended; Abduction of hip when flexed — Innervation: Nerve to quadratus femoris"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Quadratus femoris (Deep External Rotators) — Origin: Lateral border of ischial tuberosity. Insertion: Quadrate tubercle on intertrochanteric crest of femur. Action: Lateral rotation of hip when extended; Abduction of hip when flexed. Innervation: Nerve to quadratus femoris.",
+          "hint": "Review Quadratus femoris under Deep External Rotators in the Hip 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-06-q13",
+          "muscle": "Pectineus",
+          "image": "assets/muscles/island-06/Pectineus_3D.jpg",
+          "question": "[Practice / 示意] Where does Pectineus (Medial Thigh Compartment) originate and insert?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Origin: Pecten pubis and adjacent bone of pelvis; Insertion: Posterior aspect of proximal femur on pectineal line"
+            },
+            {
+              "id": "b",
+              "text": "Origin: Inner surface of obturator membrane; Margin of obturator foramen; Insertion: Medial surface of greater trochanter of femur above trochanteric fossa"
+            },
+            {
+              "id": "c",
+              "text": "Origin: Upper aspect of ischial tuberosity; Insertion: Medial surface of greater trochanter with obturator internus tendon"
+            },
+            {
+              "id": "d",
+              "text": "Origin: External surface of body of pubis; Insertion: Linea aspera on middle 1/3 of shaft of femur"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Pectineus (Medial Thigh Compartment) — Origin: Pecten pubis and adjacent bone of pelvis. Insertion: Posterior aspect of proximal femur on pectineal line. Action: Flexion and adduction of femur at hip. Innervation: Femoral nerve; May receive branch from Obturator nerve.",
+          "hint": "Review Pectineus under Medial Thigh Compartment in the Hip 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-06-q14",
+          "muscle": "Adductor longus",
+          "image": "assets/muscles/island-06/Adductor_longus_3D.jpg",
+          "question": "[Practice / 示意] Which muscle in the Hip region originates at \"External surface of body of pubis\" and inserts at \"Linea aspera on middle 1/3 of shaft of femur\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Adductor longus (Medial Thigh Compartment)"
+            },
+            {
+              "id": "b",
+              "text": "Inferior gemellus (Deep External Rotators)"
+            },
+            {
+              "id": "c",
+              "text": "Pectineus (Medial Thigh Compartment)"
+            },
+            {
+              "id": "d",
+              "text": "Adductor magnus (Medial Thigh Compartment)"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Adductor longus (Medial Thigh Compartment) — Origin: External surface of body of pubis. Insertion: Linea aspera on middle 1/3 of shaft of femur. Action: Adduction, flexion, and lateral rotation of femur at hip joint. Innervation: Obturator nerve.",
+          "hint": "Review Adductor longus under Medial Thigh Compartment in the Hip 3D Muscle Compendium.",
+          "isIllustrative": true
         }
       ]
     },
@@ -3938,6 +5142,90 @@
           "correctId": "a",
           "explanation": "Semitendinosus originates from the ischial tuberosity and sacrotuberous ligament, inserts at the pes anserinus on the medial proximal tibia, extends the hip, and flexes/medially rotates the knee (Tibial division of sciatic nerve).",
           "hint": "Check Semitendinosus in the Knee muscle table.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-07-q7",
+          "muscle": "Vastus intermedius",
+          "image": "assets/muscles/island-07/Vastus_intermedius_3D.jpg",
+          "question": "[Practice / 示意] Where does Vastus intermedius (Anterior Thigh (Quadriceps)) originate and insert?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Origin: Upper 2/3 of anterior and lateral surfaces of femur; Insertion: Deep surface of quadriceps tendon; Lateral border of patella"
+            },
+            {
+              "id": "b",
+              "text": "Origin: Outer surface of ischial tuberosity; Insertion: Medial tibial condyle; Oblique popliteal ligament; Popliteal fascia"
+            },
+            {
+              "id": "c",
+              "text": "Origin: Lateral condyle of femur; Insertion: Posterior surface of tibia above soleal line"
+            },
+            {
+              "id": "d",
+              "text": "Origin: Intertrochanteric line and medial lip of linea aspera of femur; Insertion: Medial aspect of quadriceps tendon; Medial border of patella"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Vastus intermedius (Anterior Thigh (Quadriceps)) — Origin: Upper 2/3 of anterior and lateral surfaces of femur. Insertion: Deep surface of quadriceps tendon; Lateral border of patella. Action: Extension of leg at knee joint. Innervation: Femoral nerve.",
+          "hint": "Review Vastus intermedius under Anterior Thigh (Quadriceps) in the Knee 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-07-q8",
+          "muscle": "Vastus lateralis",
+          "image": "assets/muscles/island-07/Rectus_femoris_3D.jpg",
+          "question": "[Practice / 示意] Which muscle in the Knee region originates at \"Greater trochanter and lateral lip of linea aspera\" and inserts at \"Lateral aspect of quadriceps tendon; Lateral border of patella\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Vastus lateralis (Anterior Thigh (Quadriceps))"
+            },
+            {
+              "id": "b",
+              "text": "Popliteus (Posterior Knee)"
+            },
+            {
+              "id": "c",
+              "text": "Vastus medialis (Anterior Thigh (Quadriceps))"
+            },
+            {
+              "id": "d",
+              "text": "Sartorius (Anterior Thigh)"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Vastus lateralis (Anterior Thigh (Quadriceps)) — Origin: Greater trochanter and lateral lip of linea aspera. Insertion: Lateral aspect of quadriceps tendon; Lateral border of patella. Action: Extension of leg at knee joint. Innervation: Femoral nerve.",
+          "hint": "Review Vastus lateralis under Anterior Thigh (Quadriceps) in the Knee 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-07-q9",
+          "muscle": "Semimembranosus",
+          "image": "assets/muscles/island-07/Semimembranosus_3D.jpg",
+          "question": "[Practice / 示意] Which muscle in the Knee region originates at \"Outer surface of ischial tuberosity\" and inserts at \"Medial tibial condyle; Oblique popliteal ligament; Popliteal fascia\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Semimembranosus (Posterior Thigh (Hamstrings))"
+            },
+            {
+              "id": "b",
+              "text": "Semitendinosus (Posterior Thigh (Hamstrings))"
+            },
+            {
+              "id": "c",
+              "text": "Popliteus (Posterior Knee)"
+            },
+            {
+              "id": "d",
+              "text": "Vastus medialis (Anterior Thigh (Quadriceps))"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Semimembranosus (Posterior Thigh (Hamstrings)) — Origin: Outer surface of ischial tuberosity. Insertion: Medial tibial condyle; Oblique popliteal ligament; Popliteal fascia. Action: Extension of femur at hip joint; Flexion and medial rotation of leg at knee joint. Innervation: Tibial division of sciatic nerve.",
+          "hint": "Review Semimembranosus under Posterior Thigh (Hamstrings) in the Knee 3D Muscle Compendium.",
           "isIllustrative": true
         }
       ]
@@ -4393,6 +5681,258 @@
           "correctId": "a",
           "explanation": "Abductor hallucis resides in the 1st (most superficial) layer of the sole of the foot, abducting and flexing the great toe while supporting the medial longitudinal arch (Medial plantar nerve).",
           "hint": "Check Abductor hallucis in the Ankle and Foot muscle table.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-08-q6",
+          "muscle": "Extensor hallucis longus",
+          "image": "assets/muscles/island-08/Extensor_hallucis_longus_3D.jpg",
+          "question": "[Practice / 示意] What are the primary action and nerve innervation of Extensor hallucis longus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Action: Dorsiflexion of foot at ankle; Extension of 1st digit at MTP and IP joints — Innervation: Deep fibular nerve"
+            },
+            {
+              "id": "b",
+              "text": "Action: Eversion of foot at talar joints; Plantarflexion of foot at ankle; Supports longitudinal and transverse arches — Innervation: Superficial fibular nerve"
+            },
+            {
+              "id": "c",
+              "text": "Action: Plantarflexion of foot at ankle joint; Flexion of leg at knee joint — Innervation: Tibial nerve"
+            },
+            {
+              "id": "d",
+              "text": "Action: Plantarflexion of foot at ankle joint; Flexion of leg at knee joint — Innervation: Tibial nerve"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Extensor hallucis longus (Anterior Leg) — Origin: Middle 1/2 of medial surface of fibula; Adjacent interosseous membrane. Insertion: Dorsal surface of base of distal phalanx of 1st digit. Action: Dorsiflexion of foot at ankle; Extension of 1st digit at MTP and IP joints. Innervation: Deep fibular nerve.",
+          "hint": "Review Extensor hallucis longus under Anterior Leg in the Ankle and Foot 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-08-q7",
+          "muscle": "Extensor digitorum longus",
+          "image": "assets/muscles/island-08/Extensor_digitorum_longus_3D.jpg",
+          "question": "[Practice / 示意] Where does Extensor digitorum longus (Anterior Leg) originate and insert?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Origin: Proximal 1/2 of medial surface of fibula; Lateral condyle of tibia; Interosseous membrane; Insertion: Bases of distal and middle phalanges of digits #2-5 via extensor expansions"
+            },
+            {
+              "id": "b",
+              "text": "Origin: Lateral head: Posterolateral surface of lateral femoral condyle; Medial head: Posterior surface of distal femur superior to medial condyle; Insertion: Posterior surface of calcaneus via calcaneal tendon"
+            },
+            {
+              "id": "c",
+              "text": "Origin: Lateral supracondylar line of femur; Oblique popliteal ligament of knee; Insertion: Posterior surface of calcaneus via calcaneal tendon"
+            },
+            {
+              "id": "d",
+              "text": "Origin: Middle 1/3 of posterior surface of tibia; Insertion: Plantar aspect of bases of distal phalanges of digits #2-5"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Extensor digitorum longus (Anterior Leg) — Origin: Proximal 1/2 of medial surface of fibula; Lateral condyle of tibia; Interosseous membrane. Insertion: Bases of distal and middle phalanges of digits #2-5 via extensor expansions. Action: Dorsiflexion of foot at ankle; Extension of digits #2-5 at MTP and IP joints. Innervation: Deep fibular nerve.",
+          "hint": "Review Extensor digitorum longus under Anterior Leg in the Ankle and Foot 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-08-q8",
+          "muscle": "Fibularis tertius",
+          "image": "assets/muscles/island-08/Fibularis_tertius_3D.jpg",
+          "question": "[Practice / 示意] Which muscle in the Ankle and Foot region originates at \"Medial surface of distal fibula\" and inserts at \"Dorsomedial surface of base of 5th metatarsal\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Fibularis tertius (Anterior Leg)"
+            },
+            {
+              "id": "b",
+              "text": "Plantaris (Superficial Posterior Leg)"
+            },
+            {
+              "id": "c",
+              "text": "Flexor digitorum longus (Deep Posterior Leg)"
+            },
+            {
+              "id": "d",
+              "text": "Extensor digitorum brevis (Dorsal Foot)"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Fibularis tertius (Anterior Leg) — Origin: Medial surface of distal fibula. Insertion: Dorsomedial surface of base of 5th metatarsal. Action: Dorsiflexion of foot at ankle; Eversion of foot at talar joints. Innervation: Deep fibular nerve.",
+          "hint": "Review Fibularis tertius under Anterior Leg in the Ankle and Foot 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-08-q9",
+          "muscle": "Fibularis brevis",
+          "image": "assets/muscles/island-08/Fibularis_brevis_3D.jpg",
+          "question": "[Practice / 示意] Where does Fibularis brevis (Lateral Leg) originate and insert?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Origin: Lower 2/3 of lateral surface of fibula; Intermuscular septum; Insertion: Tuberosity of base of 5th metatarsal"
+            },
+            {
+              "id": "b",
+              "text": "Origin: Superolateral surface of calcaneus; Insertion: Lateral sides of tendons of extensor digitorum longus of digits #2-4"
+            },
+            {
+              "id": "c",
+              "text": "Origin: Medial side of calcaneal tuberosity; Insertion: Medial side of base of proximal phalanx of great toe"
+            },
+            {
+              "id": "d",
+              "text": "Origin: Lateral and medial processes of calcaneal tuberosity; Plantar aponeurosis; Insertion: Lateral side of base of proximal phalanx of 5th digit"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Fibularis brevis (Lateral Leg) — Origin: Lower 2/3 of lateral surface of fibula; Intermuscular septum. Insertion: Tuberosity of base of 5th metatarsal. Action: Eversion of foot at talar joints; Plantarflexion of foot at ankle. Innervation: Superficial fibular nerve.",
+          "hint": "Review Fibularis brevis under Lateral Leg in the Ankle and Foot 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-08-q10",
+          "muscle": "Soleus",
+          "image": "assets/muscles/island-08/Soleus_3D.jpg",
+          "question": "[Practice / 示意] What are the primary action and nerve innervation of Soleus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Action: Plantarflexion of foot at ankle joint — Innervation: Tibial nerve"
+            },
+            {
+              "id": "b",
+              "text": "Action: Abduction of 5th digit at MTP joint — Innervation: Lateral plantar nerve"
+            },
+            {
+              "id": "c",
+              "text": "Action: Assists flexor digitorum longus in flexion of digits #2-5 at MTP and IP joints — Innervation: Lateral plantar nerve"
+            },
+            {
+              "id": "d",
+              "text": "Action: Adduction of digit #1 at MTP joint; Supports longitudinal and transverse arches — Innervation: Deep branch of lateral plantar nerve"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Soleus (Superficial Posterior Leg) — Origin: Soleal line and medial border of tibia; Posterior surface of proximal fibula; Fibrous arch between tibia and fibula. Insertion: Posterior surface of calcaneus via calcaneal tendon. Action: Plantarflexion of foot at ankle joint. Innervation: Tibial nerve.",
+          "hint": "Review Soleus under Superficial Posterior Leg in the Ankle and Foot 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-08-q11",
+          "muscle": "Plantaris",
+          "image": "assets/muscles/island-08/Plantaris_3D.jpg",
+          "question": "[Practice / 示意] Where does Plantaris (Superficial Posterior Leg) originate and insert?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Origin: Lateral supracondylar line of femur; Oblique popliteal ligament of knee; Insertion: Posterior surface of calcaneus via calcaneal tendon"
+            },
+            {
+              "id": "b",
+              "text": "Origin: Medial head: Medial surface of calcaneus; Lateral head: Lateral process of calcaneal tuberosity, Long plantar ligament; Insertion: Lateral sides of tendon of flexor digitorum longus in proximal sole of foot"
+            },
+            {
+              "id": "c",
+              "text": "Origin: Oblique head: Bases of 2nd-4th metatarsals, Sheath of fibularis longus tendon; Transverse head: Plantar MTP ligaments of digits #3-5; Insertion: Lateral side of base of proximal phalanx of great toe"
+            },
+            {
+              "id": "d",
+              "text": "Origin: Base and medial border of 3rd, 4th, and 5th metatarsal bones; Insertion: Medial base of proximal phalanges and extensor expansions of 3rd, 4th, and 5th digits"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Plantaris (Superficial Posterior Leg) — Origin: Lateral supracondylar line of femur; Oblique popliteal ligament of knee. Insertion: Posterior surface of calcaneus via calcaneal tendon. Action: Plantarflexion of foot at ankle joint; Flexion of leg at knee joint. Innervation: Tibial nerve.",
+          "hint": "Review Plantaris under Superficial Posterior Leg in the Ankle and Foot 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-08-q12",
+          "muscle": "Flexor digitorum longus",
+          "image": "assets/muscles/island-08/Flexor_digitorum_longus_3D.jpg",
+          "question": "[Practice / 示意] What are the primary action and nerve innervation of Flexor digitorum longus?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Action: Flexion of digits #2-5 at MTP and IP joints; Plantarflexion of foot at ankle; Supports longitudinal arches — Innervation: Tibial nerve"
+            },
+            {
+              "id": "b",
+              "text": "Action: Adduction of digits #3-5 at MTP joints; Flexion at MTP joints; Extension at IP joints — Innervation: Lateral plantar nerve"
+            },
+            {
+              "id": "c",
+              "text": "Action: Dorsiflexion of foot at ankle joint; Inversion of foot at talar joints; Dynamic support of medial longitudinal arch — Innervation: Deep fibular nerve"
+            },
+            {
+              "id": "d",
+              "text": "Action: Dorsiflexion of foot at ankle; Extension of digits #2-5 at MTP and IP joints — Innervation: Deep fibular nerve"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Flexor digitorum longus (Deep Posterior Leg) — Origin: Middle 1/3 of posterior surface of tibia. Insertion: Plantar aspect of bases of distal phalanges of digits #2-5. Action: Flexion of digits #2-5 at MTP and IP joints; Plantarflexion of foot at ankle; Supports longitudinal arches. Innervation: Tibial nerve.",
+          "hint": "Review Flexor digitorum longus under Deep Posterior Leg in the Ankle and Foot 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-08-q13",
+          "muscle": "Flexor hallucis longus",
+          "image": "assets/muscles/island-08/Flexor_hallucis_longus_3D.jpg",
+          "question": "[Practice / 示意] Where does Flexor hallucis longus (Deep Posterior Leg) originate and insert?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Origin: Distal 2/3 of posterior surface of fibula; Adjacent interosseous membrane; Insertion: Plantar surface of base of distal phalanx of 1st digit"
+            },
+            {
+              "id": "b",
+              "text": "Origin: Upper 2/3 of lateral proximal tibia; Lateral tibial condyle; Interosseous membrane; Insertion: Medial and inferior surface of medial cuneiform; Adjacent base of 1st metatarsal"
+            },
+            {
+              "id": "c",
+              "text": "Origin: Proximal 1/2 of medial surface of fibula; Lateral condyle of tibia; Interosseous membrane; Insertion: Bases of distal and middle phalanges of digits #2-5 via extensor expansions"
+            },
+            {
+              "id": "d",
+              "text": "Origin: Lateral surface of proximal fibula; Lateral tibial condyle; Insertion: Plantar aspect of lateral side of distal medial cuneiform and base of 1st metatarsal"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Flexor hallucis longus (Deep Posterior Leg) — Origin: Distal 2/3 of posterior surface of fibula; Adjacent interosseous membrane. Insertion: Plantar surface of base of distal phalanx of 1st digit. Action: Flexion of 1st digit at MTP and IP joints; Plantarflexion of foot at ankle; Supports longitudinal arches. Innervation: Tibial nerve.",
+          "hint": "Review Flexor hallucis longus under Deep Posterior Leg in the Ankle and Foot 3D Muscle Compendium.",
+          "isIllustrative": true
+        },
+        {
+          "id": "island-08-q14",
+          "muscle": "Extensor digitorum brevis",
+          "image": "assets/muscles/island-08/Extensor_digitorum_brevis_3D.jpg",
+          "question": "[Practice / 示意] Which muscle in the Ankle and Foot region originates at \"Superolateral surface of calcaneus\" and inserts at \"Lateral sides of tendons of extensor digitorum longus of digits #2-4\"?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Extensor digitorum brevis (Dorsal Foot)"
+            },
+            {
+              "id": "b",
+              "text": "Extensor digitorum longus (Anterior Leg)"
+            },
+            {
+              "id": "c",
+              "text": "Fibularis longus (Lateral Leg)"
+            },
+            {
+              "id": "d",
+              "text": "Gastrocnemius (Superficial Posterior Leg)"
+            }
+          ],
+          "correctId": "a",
+          "explanation": "Extensor digitorum brevis (Dorsal Foot) — Origin: Superolateral surface of calcaneus. Insertion: Lateral sides of tendons of extensor digitorum longus of digits #2-4. Action: Extension of digits #2-4 at MTP and IP joints. Innervation: Deep fibular nerve.",
+          "hint": "Review Extensor digitorum brevis under Dorsal Foot in the Ankle and Foot 3D Muscle Compendium.",
           "isIllustrative": true
         }
       ]
