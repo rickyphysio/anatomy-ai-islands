@@ -1235,10 +1235,8 @@
           "insertion": "Inferior surface of basilar part of occipital bone",
           "action": "Flexion of head",
           "innervation": "Anterior rami of cervical spinal nerves",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-01/Longus_capitis_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-01/Rectus_capitis_anterior_3D.jpg",
+          "hasOriginalImage": true
         },
         {
           "id": "island-01-m21",
@@ -1270,10 +1268,8 @@
           "insertion": "Upper surface of 1st rib behind subclavian artery",
           "action": "Elevation of 1st rib during forced inspiration; Lateral flexion of neck (ipsilateral)",
           "innervation": "Anterior rami of cervical spinal nerves",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-01/Scalene_anterior_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-01/Scalene_medius_3D.jpg",
+          "hasOriginalImage": true
         },
         {
           "id": "island-01-m24",
@@ -1305,10 +1301,8 @@
           "insertion": "Medial part of inferior nuchal line",
           "action": "Extension of head",
           "innervation": "Suboccipital nerve",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-01/Rectus_capitis_posterior_major_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-01/Rectus_capitis_posterior_minor_3D.jpg",
+          "hasOriginalImage": true
         },
         {
           "id": "island-01-m27",
@@ -3584,10 +3578,8 @@
           "insertion": "Inferior aspect of adjacent spinous processes along vertebral column",
           "action": "Stabilization of vertebral column",
           "innervation": "Posterior rami of spinal nerves",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-05/Rotatores_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-05/Interspinales_3D.jpg",
+          "hasOriginalImage": true
         },
         {
           "id": "island-05-m08",
@@ -3597,10 +3589,8 @@
           "insertion": "Transverse processes of vertebra superior to origin",
           "action": "Stabilization of vertebral column",
           "innervation": "Anterior and posterior rami of spinal nerves",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-05/Rotatores_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-05/Intertransversarii_3D.jpg",
+          "hasOriginalImage": true
         },
         {
           "id": "island-05-m09",
@@ -3621,10 +3611,8 @@
           "insertion": "Superior border of rib 1 level below origin",
           "action": "Unilateral: Side flexion of vertebral column (ipsilateral), Rotation of trunk (contralateral); Bilateral: Elevation of ribs during inhalation",
           "innervation": "Posterior rami of spinal nerves",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-05/Rotatores_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-05/Levatores_costarum_3D.jpg",
+          "hasOriginalImage": true
         },
         {
           "id": "island-05-m11",
@@ -3689,10 +3677,8 @@
           "insertion": "Pecten pubis; Iliopubic eminence; Iliac fascia",
           "action": "Assists with flexion of spine",
           "innervation": "Anterior rami of 1st lumbar spinal nerve",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-05/Quadratus_lumborum_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-05/Psoas_minor_3D.jpg",
+          "hasOriginalImage": true
         },
         {
           "id": "island-05-m17",
@@ -3702,10 +3688,8 @@
           "insertion": "Central tendon",
           "action": "Primary muscle of inspiration; Draws central tendon inferiorly to change volume and pressure within thoracic and abdominal cavities",
           "innervation": "Phrenic nerve",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-05/Multifidus_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-05/Diaphragm_3D.jpg",
+          "hasOriginalImage": true
         },
         {
           "id": "island-05-m18",
@@ -3737,10 +3721,8 @@
           "insertion": "Anococcygeal ligament; Coccyx",
           "action": "Elevation of pelvic floor; Support for pelvic viscera",
           "innervation": "Nerve to levator ani muscles; Inferior rectal nerves",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-05/Puborectalis_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-05/Iliococcygeus_3D.jpg",
+          "hasOriginalImage": true
         },
         {
           "id": "island-05-m21",
@@ -3750,10 +3732,8 @@
           "insertion": "Inferior end of sacrum; Coccyx",
           "action": "Support for pelvic viscera; Elevation of pelvic floor",
           "innervation": "Nerve to levator ani muscles",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-05/Multifidus_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-05/Coccygeus_Ischiococcygeus_3D.jpg",
+          "hasOriginalImage": true
         },
         {
           "id": "island-05-m22",
@@ -3774,10 +3754,8 @@
           "insertion": "Contralateral muscle and perineal body",
           "action": "Fixation and stabilization of perineal body",
           "innervation": "Perineal nerve",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-05/External_anal_sphincter_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-05/Superficial_transverse_perinei_3D.jpg",
+          "hasOriginalImage": true
         },
         {
           "id": "island-05-m24",
@@ -3787,10 +3765,8 @@
           "insertion": "Tendinous raphe of contralateral deep perineal muscle",
           "action": "Fixation and stabilization of pelvic floor; Expulsion of semen (males) and urine",
           "innervation": "Perineal nerve",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-05/External_anal_sphincter_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-05/Deep_transverse_perinei_3D.jpg",
+          "hasOriginalImage": true
         },
         {
           "id": "island-05-m25",
@@ -3800,10 +3776,8 @@
           "insertion": "Corpus cavernosum; Crus of clitoris (females) / Crus of penis (males)",
           "action": "Compression of corpus cavernosum",
           "innervation": "Perineal nerve",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-05/External_anal_sphincter_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-05/Ischiocavernosus_3D.jpg",
+          "hasOriginalImage": true
         },
         {
           "id": "island-05-m26",
@@ -3813,10 +3787,8 @@
           "insertion": "Perineal membrane; Females: Corpus cavernosum of clitoris; Males: Dorsal surface of corpus spongiosum and deep penile fascia",
           "action": "Females: Compression of vestibular bulb and constriction of vaginal orifice; Males: Compression of bulb of penis and spongy urethra",
           "innervation": "Perineal nerve",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-05/External_anal_sphincter_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-05/Bulbospongiosus_3D.jpg",
+          "hasOriginalImage": true
         }
       ],
       "quizzes": [
@@ -4131,7 +4103,7 @@
         {
           "id": "island-05-q12",
           "muscle": "Interspinales",
-          "image": "assets/muscles/island-05/Rotatores_3D.jpg",
+          "image": "assets/muscles/island-05/Interspinales_3D.jpg",
           "question": "[Practice / 示意] Which muscle in the Trunk region originates at \"Superior aspect of spinous processes along vertebral column\" and inserts at \"Inferior aspect of adjacent spinous processes along vertebral column\"?",
           "options": [
             {
@@ -4159,7 +4131,7 @@
         {
           "id": "island-05-q13",
           "muscle": "Intertransversarii",
-          "image": "assets/muscles/island-05/Rotatores_3D.jpg",
+          "image": "assets/muscles/island-05/Intertransversarii_3D.jpg",
           "question": "[Practice / 示意] What are the primary action and nerve innervation of Intertransversarii?",
           "options": [
             {
@@ -4914,10 +4886,8 @@
           "insertion": "Lateral aspect of quadriceps tendon; Lateral border of patella",
           "action": "Extension of leg at knee joint",
           "innervation": "Femoral nerve",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-07/Rectus_femoris_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-07/Vastus_lateralis_3D.jpg",
+          "hasOriginalImage": true
         },
         {
           "id": "island-07-m05",
@@ -5175,7 +5145,7 @@
         {
           "id": "island-07-q8",
           "muscle": "Vastus lateralis",
-          "image": "assets/muscles/island-07/Rectus_femoris_3D.jpg",
+          "image": "assets/muscles/island-07/Vastus_lateralis_3D.jpg",
           "question": "[Practice / 示意] Which muscle in the Knee region originates at \"Greater trochanter and lateral lip of linea aspera\" and inserts at \"Lateral aspect of quadriceps tendon; Lateral border of patella\"?",
           "options": [
             {
@@ -5440,10 +5410,8 @@
           "insertion": "Sides of plantar surface of bases of middle phalanges of digits #2-5",
           "action": "Flexion of digits #2-5 at MTP and IP joints",
           "innervation": "Medial plantar nerve",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-08/Abductor_hallucis_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-08/Flexor_digitorum_brevis_3D.jpg",
+          "hasOriginalImage": true
         },
         {
           "id": "island-08-m17",
@@ -5453,10 +5421,8 @@
           "insertion": "Lateral side of base of proximal phalanx of 5th digit",
           "action": "Abduction of 5th digit at MTP joint",
           "innervation": "Lateral plantar nerve",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-08/Abductor_hallucis_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-08/Abductor_digiti_minimi_3D.jpg",
+          "hasOriginalImage": true
         },
         {
           "id": "island-08-m18",
@@ -5477,10 +5443,8 @@
           "insertion": "Lateral sides of tendon of flexor digitorum longus in proximal sole of foot",
           "action": "Assists flexor digitorum longus in flexion of digits #2-5 at MTP and IP joints",
           "innervation": "Lateral plantar nerve",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-08/Lumbricals_foot_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-08/Quadratus_plantae_3D.jpg",
+          "hasOriginalImage": true
         },
         {
           "id": "island-08-m20",
@@ -5501,10 +5465,8 @@
           "insertion": "Lateral side of base of proximal phalanx of great toe",
           "action": "Adduction of digit #1 at MTP joint; Supports longitudinal and transverse arches",
           "innervation": "Deep branch of lateral plantar nerve",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-08/Flexor_hallucis_brevis_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-08/Adductor_hallucis_3D.jpg",
+          "hasOriginalImage": true
         },
         {
           "id": "island-08-m22",
@@ -5514,10 +5476,8 @@
           "insertion": "Base of lateral side of proximal phalanx of 5th digit",
           "action": "Flexion of digit #5 at MTP joint; Supports lateral longitudinal arch",
           "innervation": "Superficial branch of lateral plantar nerve",
-          "image": null,
-          "hasOriginalImage": false,
-          "fallbackImage": "assets/muscles/island-08/Flexor_hallucis_brevis_3D.jpg",
-          "illustrativeImageNote": "Illustrative Diagram & Group Reference (示意圖)"
+          "image": "assets/muscles/island-08/Flexor_digiti_minimi_brevis_3D.jpg",
+          "hasOriginalImage": true
         },
         {
           "id": "island-08-m23",
